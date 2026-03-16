@@ -47,6 +47,7 @@ Run the application:
 
 python sistema_clientes.py
 
+![App Screenshot](sistema_clientes.jpg)
 
 Author
 
